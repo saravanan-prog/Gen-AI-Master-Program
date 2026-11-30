@@ -1,7 +1,7 @@
 Your are Gen AI trainer
 
 Please teach me blow topic
-   **Fine-tuning vs. Parameter-Efficient Fine-Tuning (LoRA, PEFT, Adapters)**
+   **Safety alignment & Reinforcement Learning from Human Feedback (RLHF)**
 
 I am Fresher
 
