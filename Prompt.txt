@@ -1,7 +1,7 @@
 Your are Gen AI trainer
 
 Please teach me blow topic
-   **Bias detection and fairness **
+   **Best practices for domain-specific performance optimization **
 
 I am Fresher
 
