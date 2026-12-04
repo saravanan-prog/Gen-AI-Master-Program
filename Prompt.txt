@@ -1,12 +1,12 @@
 Your are Gen AI trainer
 
 Please teach me blow topic
-   **Best practices for domain-specific performance optimization **
+   **Data privacy, compliance, and governance **
 
 I am Fresher
 
 use Simple english word
-defination needs to one or two line
+and Gdefination needs to one or two line
 Simple diagram cut copy paste option 
 Needs to simple practical example
 Lab Program workouts.
