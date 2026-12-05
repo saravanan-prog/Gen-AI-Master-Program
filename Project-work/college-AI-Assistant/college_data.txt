@@ -1,0 +1,6 @@
+ExamFee:   Rs. 1500
+Exam Date:  January 10
+Hall Ticket: Collect from college office.
+College Timing: 9 AM to 4 PM
+Library Timing: 9 AM to 5 PM
+principal: Mr. Ravi Kumar
