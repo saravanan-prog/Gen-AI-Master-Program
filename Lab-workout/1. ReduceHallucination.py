@@ -13,7 +13,6 @@ question = "Who is the principal?"
 retrieved_data = None
 
 for key, value in college_data.items():
-    print("key===>",key,"value===>",value)
     if key in question.lower():
         retrieved_data = value
         
