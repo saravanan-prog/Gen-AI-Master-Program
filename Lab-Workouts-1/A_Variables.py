@@ -1,9 +1,23 @@
-firstNumber  = 100
-secondNumber = 200
+studentName = "saravanan"
+StudentAge  = 28
+student_picked_course = "react"
+student_fees = 6000
 
-result  = firstNumber + secondNumber
+list = ["apple",50,True]   #list-variable
 
-print("Result====>",result)
+
+result = f"""
+    Student name is {studentName}
+    Student Age  is {StudentAge}
+    Student picked course {student_picked_course}
+    Student Fees {student_fees}
+    list example {list[1]}
+"""
+
+
+print(result)
+
+
 
 
 
