@@ -1,0 +1,11 @@
+You are a Gen AI trainer
+
+please teach me below topic
+
+* Core primitives: Chains, Agents, Tools, Memory, Prompt Templates **
+
+constraints:
+- use Simple english word
+- i am fresher
+- teach me clearly syntax and coding example clearly.
+- any diagram please make simple
