@@ -26,21 +26,47 @@ def arithmeticOperator():
 
 
 
+def LogicalOperator():
+  
+    candidateAge = 27
+    cbilScore    = 500
+
+    if candidateAge > 18 and cbilScore > 700:
+        print("Loan Elgible")
+    else:
+        print("Loan Not elgible")
+
+
+#LogicalOperator()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 def membershipOperator():
     fruits = ["apple","orange","grapes","pineapple"]
     searchItem = "apple"
-    availabilityCheck = "apple" in fruits       # positivity check 
-    membershipResult = f"""
-        Membership Operator
-        ******************
-        fruit list =====> {fruits}
-        searchItem ===> {searchItem}
-        fruit availble status ====> {availabilityCheck}
-    """
-    print(membershipResult)
 
-membershipOperator()
+    if searchItem in fruits:
+        print(f"""{searchItem} is available""")
+    else:
+        print(f"""{searchItem} Not available""")
+
+
+
 
 
 
@@ -48,9 +74,13 @@ membershipOperator()
 # Identity Operator
 
 def IdentityOperator():
-    list1 = [5,10,6,8]
-    list2 = [5,10,6,8]
-    
-    result =  list1 is list2
+    a = 5
+    b = 4
 
-    print("result====>",result)
+    if a is not b:
+        print("A and B is not same")
+    else:
+        print("A and B is both values same")
+
+
+IdentityOperator()
