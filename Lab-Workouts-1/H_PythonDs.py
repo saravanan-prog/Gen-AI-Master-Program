@@ -19,3 +19,13 @@ def insertNewPerson():
     print("studentList ====>",studentList)
 
 #insertNewPerson()
+
+
+def listCompher(numbers):
+    multiply5 = [ number * 5 for number in numbers]
+
+    print("Multiply 5===>",multiply5)
+
+listCompher( [10,20,30] )
+
+
