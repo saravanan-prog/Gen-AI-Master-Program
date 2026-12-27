@@ -1,8 +1,8 @@
-You are a Gen AI trainer
+You are a LangChain trainer
 
 please teach me below topic
 
-* Core primitives: Chains, Agents, Tools, Memory, Prompt Templates **
+* Environment setup, API key management, and SDK configuration **
 
 constraints:
 - use Simple english word
