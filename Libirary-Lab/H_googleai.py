@@ -3,6 +3,7 @@ from google import genai
 import os
 
 load_dotenv()
+
 google_api_key = os.getenv("GOOGLE_API_KEY")
 
 clinet = genai.Client(api_key = google_api_key )
