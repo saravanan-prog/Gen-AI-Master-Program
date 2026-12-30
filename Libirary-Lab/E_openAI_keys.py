@@ -1,8 +1,8 @@
 import os
-from dotenv import load_dotenv 
+from dotenv import load_dotenv
 
 load_dotenv()
 
-key = os.getenv("SARAVANAN")
+key = os.getenv("SOCIAL_KEY")
 
 print("Key available:", key )
